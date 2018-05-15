@@ -45,7 +45,7 @@ Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi 
 
 | Bulan     | Kompetisi |
 |-----------|-----------|
-| Januari   | Facebook Hacker Cup |
+| Januari   | Facebook Hacker Cup, Arkavidia |
 | Februari  | |
 | Maret     | |
 | April     | Vocomfest, Google Code Jam |

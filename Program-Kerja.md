@@ -1,0 +1,29 @@
+COMTRAN (Competitive Traveling Nerd) merupakan komunitas yang memiliki fokus untuk mengikuti kompetisi pemrograman kompetitif baik di tingkat nasional, regional, maupun internasional. Kami melakukan rekruitasi beberapa kali di setiap tahunnya untuk mempersiapkan diri sebelum berpartisipasi dalam suatu kompetisi. Kegiatan utama kami adalah belajar serta latihan bersama dengan memanfaatkan *online judge* yang ada seperti HackerRank, Codechef, SPOJ, TLX, dan sebagianya.
+
+## Pendahuluan
+
+Partisipasi mahasiswa/i Universitas Telkom dalam ranah pemrograman kompetitif setiap tahunnya tergolong sedikit. Padahal, pemrograman kompetitif merupakan salah satu ajang bergengsi di dunia Informatika. Untuk membangun kembali semangat kompetisi khususnya dalam pemrograman kompetitif, maka kami mendirikan COMTRAN.
+
+COMTRAN merupakan kependekan dari Competitive Traveling Nerd. Untuk setiap kata yang terdapat pada COMTRAN memiliki representasi masing-masing. Pertama, kata "competitive" didasari pada tujuan awal kami yang senantiasa selalu bersaing untuk menjadi yang terbaik. Kedua, kata "traveling" diambil dari salah satu nama *problem* populer yaitu Traveling Salesman Problem. Kata tersebut juga didasari pada keluaran dari hasil latihan kami yaitu mengikuti final. Dengan kata lain, melakukan perjalan menuju lokasi final. Terakhir, kata "nerd" didasari pada kebiasaan kami yang selalu membaca, belajar, dan melakukan implementasi hasil belajar sehingga orang-orang memanggil kami dengan sebutan tersebut.
+
+## Rekam Jejak
+
+COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sejak dini. Pendiri COMTRAN adalah mahasiswa S1 Teknik Informatika angkatan 2016 dan 2017. Rekam jejak kami dalam mengikuti berbagai macam kegiatan kompetitif adalah sebagai berikut.
+
+- Google Summer of Code Student 2018, organisasi Haskell.
+- Juara 2 Vocomfest 2017, Mobile Development.
+- Finalis ACM-ICPC Asia Jakarta Regional Contest 2017 di BINUS.
+- Finalis ACM-ICPC Provincial melalui IdeaFuse 2016 di STMIK Mikroskil.
+- Juara 3 Campus Programming Competition di Universitas Telkom oleh IEEE.
+- Finalis (Peringkat 4) UII ICSW 2017 di Yogyakarta.
+- Best Five Besut Kode 2016 tingkat Nasional, diselenggarakan oleh Wikimedia Indonesia.
+- Top 11 Facebook Developer Circle Bandung Hackathon.
+- Finalis GEMASTIK 2017, Game Development.
+
+Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kompetitif seperti olimpiade dan sejenisnya. Berikut ini prestasi yang diperoleh oleh pendiri COMTRAN kategori pemrograman dan logika.
+
+- Juara 3 Bebras Challenge untuk SMA, diselenggarakan oleh TOKI dan Bebras Indonesia.
+- Juara 2 OSK Olimpiade Komputer tingkat Kota Magelang, Jawa Tengah.
+- Peringkat 7 OSK Olimpiade Komputer tingkat Kabupaten Bogor, Jawa Barat.
+
+(...)

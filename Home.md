@@ -1,1 +1,1 @@
-Welcome to the proposals wiki!
+Welcome to the COMTRAN Proposals wiki!

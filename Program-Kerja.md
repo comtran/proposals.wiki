@@ -44,3 +44,33 @@ Sebagai komunitas yang didirikan untuk mendukung kegiatan kompetisi pemrograman 
 Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi daring yang diselenggarakan oleh *online judge* seperti HackerRank, Codechef, dan Codeforces. Selain itu, kami juga akan mengikuti kompetisi yang bersifat *onsite* seperti Vocomfest, IdeaFuse, Compfest, GEMASTIK, INC, dan lain-lain.
 
 (...)
+
+## Usulan Anggaran
+
+### 2018 Q2
+
+...
+
+### 2018 Q3
+
+...
+
+### 2018 Q4
+
+...
+
+### 2019 Q1
+
+...
+
+### 2019 Q2
+
+...
+
+### 2018 Q3
+
+...
+
+### 2019 Q4
+
+...

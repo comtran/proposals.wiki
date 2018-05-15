@@ -11,7 +11,7 @@ COMTRAN merupakan kependekan dari Competitive Traveling Nerd. Untuk setiap kata 
 COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sejak dini. Pendiri COMTRAN adalah mahasiswa S1 Teknik Informatika angkatan 2016 dan 2017. Rekam jejak kami dalam mengikuti berbagai macam kegiatan kompetitif adalah sebagai berikut.
 
 - Google Summer of Code Student 2018, organisasi Haskell.
-- Juara 2 Vocomfest 2017, Mobile Development.
+- Juara 2 Vocomfest 2018, Mobile Development.
 - Finalis ACM-ICPC Asia Jakarta Regional Contest 2017 di BINUS.
 - Finalis ACM-ICPC Provincial melalui IdeaFuse 2016 di STMIK Mikroskil.
 - Juara 3 Campus Programming Competition 2017 di Universitas Telkom oleh IEEE.

@@ -41,7 +41,22 @@ Sebagai komunitas yang didirikan untuk mendukung kegiatan kompetisi pemrograman 
 
 ## Rencana Partisipasi dalam Kompetisi
 
-Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi daring yang diselenggarakan oleh *online judge* seperti HackerRank, Codechef, dan Codeforces. Selain itu, kami juga akan mengikuti kompetisi yang bersifat *onsite* seperti Vocomfest, IdeaFuse, Compfest, GEMASTIK, INC, dan lain-lain.
+Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi daring yang diselenggarakan oleh *online judge* seperti Google Code Jam, Facebook Hacker Cup, HackerRank, Codechef, dan Codeforces. Selain itu, kami juga akan mengikuti kompetisi yang bersifat *onsite* seperti Vocomfest, IdeaFuse, Compfest, GEMASTIK, INC, dan lain-lain. Jadwal di bawah berlaku untuk setiap tahunnya dan berdasarkan tanggal pada saat ronde kualifikasinya.
+
+| Bulan     | Kompetisi |
+|-----------|-----------|
+| Januari   | Facebook Hacker Cup |
+| Februari  | |
+| Maret     | |
+| April     | Vocomfest, Google Code Jam |
+| Mei       | IdeaFuse |
+| Juni      | |
+| Juli      | |
+| Agustus   | Compfest |
+| September | |
+| Oktober   | INC |
+| November  | ACM-ICPC Regional |
+| Desember  | |
 
 (...)
 

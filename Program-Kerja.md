@@ -1,4 +1,4 @@
-COMTRAN (Competitive Traveling Nerd) merupakan komunitas yang memiliki fokus untuk mengikuti kompetisi pemrograman kompetitif baik di tingkat nasional, regional, maupun internasional. Kami melakukan rekruitasi beberapa kali di setiap tahunnya untuk mempersiapkan diri sebelum berpartisipasi dalam suatu kompetisi. Kegiatan utama kami adalah belajar serta latihan bersama dengan memanfaatkan *online judge* yang ada seperti HackerRank, Codechef, SPOJ, TLX, dan sebagianya.
+COMTRAN (Competitive Traveling Nerd) merupakan komunitas yang memiliki fokus untuk mengikuti kompetisi pemrograman kompetitif baik di tingkat nasional, regional, maupun internasional. Kami melakukan rekruitasi beberapa kali di setiap tahunnya untuk mempersiapkan diri sebelum berpartisipasi dalam suatu kompetisi. Kegiatan utama kami adalah belajar serta latihan bersama dengan memanfaatkan *online judge* yang ada seperti HackerRank, CodeChef, SPOJ, TLX, dan sebagianya.
 
 ## Pendahuluan
 
@@ -25,11 +25,11 @@ COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sej
 Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kompetitif seperti olimpiade dan sejenisnya. Berikut ini prestasi yang diperoleh oleh pendiri COMTRAN kategori pemrograman dan logika.
 
 - Juara 3 Bebras Challenge 2016 untuk SMA, diselenggarakan oleh TOKI dan Bebras Indonesia.
+- Top 15 Weekly Ranking Codefight 2016.
 - Finalis (Peringkat 5) IFEST 2015, Universitas Atma Jaya Yogyakarta.
 - Juara 2 OSK Komputer 2015 tingkat Kota Magelang, Jawa Tengah.
 - Finalis ECEPC 2015, Universitas Kristen Satya Wacana.
 - Peringkat 7 OSK Komputer 2015 tingkat Kabupaten Bogor, Jawa Barat.
-- Top 15 Weekly Ranking Codefight 2016.
 
 ## Ekspektasi Pencapaian
 
@@ -41,6 +41,7 @@ Sebagai komunitas yang didirikan untuk mendukung kegiatan kompetisi pemrograman 
 - Paling tidak satu tim menjadi finalis GEMASTIK 2018.
 - Dua tim menjadi finalis ACM-ICPC Asia Jakarta Regional 2018.
 - Paling tidak satu anggota yang mendapatkan Bronze Medal melalui HackerRank Competition.
+- HackerRank rating mencapai 1.900 atau CodeChef bintang empat.
 
 (...)
 
@@ -62,6 +63,13 @@ Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi 
 | Oktober   | INC |
 | November  | ACM-ICPC Regional |
 | Desember  | |
+
+Selain itu, terdapat beberapa kompetisi *online* yang waktunya tidak dapat ditentukan dengan pasti. Lebih tepatnya, kami tidak dapat memprediksi kemunculannya.
+
+| Penyelenggara | Nama Kompetisi atau Kontes |
+|---------------|----------------------------|
+| HackerRank    | Rookie Rank, 101 Hack, Week of Code, World CodeSprint, University CodeSprint (...) |
+| CodeChef      | Cookoff, Lunchtime, LoC, Coder's Legacy |
 
 (...)
 
@@ -87,7 +95,7 @@ Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi 
 
 ...
 
-### 2018 Q3
+### 2019 Q3
 
 ...
 

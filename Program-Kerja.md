@@ -75,6 +75,8 @@ Selain itu, terdapat beberapa kompetisi *online* yang waktunya tidak dapat diten
 
 ## Usulan Anggaran
 
+(Dikategorikan antara pembinaan dan pemberangkatan)
+
 ### 2018 Q2
 
 ...

@@ -15,11 +15,13 @@ COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sej
 - Finalis ACM-ICPC Provincial melalui IdeaFuse 2018 di STMIK Mikroskil.
 - Finalis ACM-ICPC Asia Jakarta Regional Contest 2017 di BINUS.
 - Finalis ACM-ICPC Provincial melalui IdeaFuse 2017 di STMIK Mikroskil.
-- Juara 3 Campus Programming Competition 2017 di Universitas Telkom oleh IEEE.
+- Juara 3 Campus Programming Competition 2017 di Universitas Telkom oleh IEEE Tel-U.
 - Finalis (Peringkat 4) UII ICSW 2017 di Yogyakarta.
-- Best Five Besut Kode 2016 tingkat Nasional, diselenggarakan oleh Wikimedia Indonesia.
 - Top 11 Facebook Developer Circle Bandung Hackathon 2017.
 - Finalis GEMASTIK 2017, Game Development.
+- Best Five Besut Kode 2016 tingkat Nasional, diselenggarakan oleh Wikimedia Indonesia.
+- Finalis Campus Programming Competition 2016 di Universitas Telkom oleh IEEE Tel-U.
+- Top 15 Weekly Ranking Codefight 2016.
 
 Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kompetitif seperti olimpiade dan sejenisnya. Berikut ini prestasi yang diperoleh oleh pendiri COMTRAN kategori pemrograman dan logika.
 

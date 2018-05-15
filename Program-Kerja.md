@@ -21,7 +21,6 @@ COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sej
 - Finalis GEMASTIK 2017, Game Development.
 - Best Five Besut Kode 2016 tingkat Nasional, diselenggarakan oleh Wikimedia Indonesia.
 - Finalis Campus Programming Competition 2016 di Universitas Telkom oleh IEEE Tel-U.
-- Top 15 Weekly Ranking Codefight 2016.
 
 Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kompetitif seperti olimpiade dan sejenisnya. Berikut ini prestasi yang diperoleh oleh pendiri COMTRAN kategori pemrograman dan logika.
 
@@ -30,6 +29,7 @@ Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kom
 - Juara 2 OSK Komputer 2015 tingkat Kota Magelang, Jawa Tengah.
 - Finalis ECEPC 2015, Universitas Kristen Satya Wacana.
 - Peringkat 7 OSK Komputer 2015 tingkat Kabupaten Bogor, Jawa Barat.
+- Top 15 Weekly Ranking Codefight 2016.
 
 ## Ekspektasi Pencapaian
 

@@ -12,8 +12,9 @@ COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sej
 
 - Google Summer of Code Student 2018, organisasi Haskell.
 - Juara 2 Vocomfest 2018, Mobile Development.
+- Finalis ACM-ICPC Provincial melalui IdeaFuse 2018 di STMIK Mikroskil.
 - Finalis ACM-ICPC Asia Jakarta Regional Contest 2017 di BINUS.
-- Finalis ACM-ICPC Provincial melalui IdeaFuse 2016 di STMIK Mikroskil.
+- Finalis ACM-ICPC Provincial melalui IdeaFuse 2017 di STMIK Mikroskil.
 - Juara 3 Campus Programming Competition 2017 di Universitas Telkom oleh IEEE.
 - Finalis (Peringkat 4) UII ICSW 2017 di Yogyakarta.
 - Best Five Besut Kode 2016 tingkat Nasional, diselenggarakan oleh Wikimedia Indonesia.

@@ -26,4 +26,21 @@ Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kom
 - Juara 2 OSK Komputer 2015 tingkat Kota Magelang, Jawa Tengah.
 - Peringkat 7 OSK Komputer 2015 tingkat Kabupaten Bogor, Jawa Barat.
 
+## Ekspektasi Pencapaian
+
+Sebagai komunitas yang didirikan untuk mendukung kegiatan kompetisi pemrograman kompetitif, berikut ini adalah target-target pencapaian untuk beberapa tahun ke depan.
+
+### 2018
+
+- Paling tidak satu tim menjadi finalis SCPC Compfest X.
+- Paling tidak satu tim menjadi finalis GEMASTIK 2018.
+- Dua tim menjadi finalis ACM-ICPC Asia Jakarta Regional 2018.
+- Paling tidak satu anggota yang mendapatkan Bronze Medal melalui HackerRank Competition.
+
+(...)
+
+## Rencana Partisipasi dalam Kompetisi
+
+Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi daring yang diselenggarakan oleh *online judge* seperti HackerRank, Codechef, dan Codeforces. Selain itu, kami juga akan mengikuti kompetisi yang bersifat *onsite* seperti Vocomfest, IdeaFuse, Compfest, GEMASTIK, INC, dan lain-lain.
+
 (...)

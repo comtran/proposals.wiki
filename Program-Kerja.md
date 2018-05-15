@@ -23,7 +23,7 @@ COMTRAN didirikan oleh mahasiswa-mahasiswa yang memiliki semangat kompetitif sej
 Pendiri COMTRAN sejak bangku SMA juga telah beberapa kali mengikuti kegiatan kompetitif seperti olimpiade dan sejenisnya. Berikut ini prestasi yang diperoleh oleh pendiri COMTRAN kategori pemrograman dan logika.
 
 - Juara 3 Bebras Challenge 2016 untuk SMA, diselenggarakan oleh TOKI dan Bebras Indonesia.
-- Juara 2 OSK Olimpiade Komputer 2015 tingkat Kota Magelang, Jawa Tengah.
-- Peringkat 7 OSK Olimpiade Komputer 2015 tingkat Kabupaten Bogor, Jawa Barat.
+- Juara 2 OSK Komputer 2015 tingkat Kota Magelang, Jawa Tengah.
+- Peringkat 7 OSK Komputer 2015 tingkat Kabupaten Bogor, Jawa Barat.
 
 (...)

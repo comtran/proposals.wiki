@@ -37,11 +37,13 @@ Sebagai komunitas yang didirikan untuk mendukung kegiatan kompetisi pemrograman 
 
 ### 2018
 
-- Paling tidak satu tim menjadi finalis SCPC Compfest X.
-- Paling tidak satu tim menjadi finalis GEMASTIK 2018.
-- Dua tim menjadi finalis ACM-ICPC Asia Jakarta Regional 2018.
-- Paling tidak satu anggota yang mendapatkan Bronze Medal melalui HackerRank Competition.
-- HackerRank rating mencapai 1.900 atau CodeChef bintang empat.
+- Minimal satu tim menjadi finalis SCPC CompFest X.
+- Minimal satu tim menjadi finalis GEMASTIK 2018.
+- Minimal dua tim menjadi finalis ACM-ICPC Asia Jakarta Regional 2018.
+- Paling tidak salah satu anggota COMTRAN mendapatkan Bronze Medal melalui HackerRank Competition.
+- Paling tidak salah satu anggota COMTRAN memiliki rating HackerRank mencapai 1900 atau mendapat bintang empat di CodeChef.
+- Menyelesaikan slide Open Couse yang dapat digunakan untuk belajar oleh mahasiswa/i.
+- Menyelesaikan pembangungan website resmi COMTRAN.
 
 (...)
 
@@ -57,8 +59,8 @@ Cara kami mengukur kemampuan kami adalah dengan latihan dan mengikuti kompetisi 
 | April     | Vocomfest, Google Code Jam |
 | Mei       | IdeaFuse |
 | Juni      | |
-| Juli      | |
-| Agustus   | Compfest |
+| Juli      | CompTech |
+| Agustus   | CompFest |
 | September | |
 | Oktober   | INC |
 | November  | ACM-ICPC Regional |
